@@ -1,0 +1,362 @@
+{
+  "Oregon": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Los Angeles": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "San Jose": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Oregon-2": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Phoenix": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Chicago": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Dallas": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Virginia": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Miami": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Montreal": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Ireland": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "London": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "London-2": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Paris": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Frankfurt-2": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Frankfurt": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Milan": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Singapore": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Singapore-2": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  },
+  "Tokyo": {
+    "read_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "upload_only": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "assigned_bucket": {
+      "accesskey": "",
+      "secret key": ""
+    },
+    "governance_bypass_required": {
+      "accesskey": "",
+      "secret key": ""
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "host": "smtp.gmail.com",
+  "port": 587,
+  "sender": "sanjaysanjay@idrivesoftware827.onmicrosoft.com",
+  "recipients": [
+    "mahendra.reddy@idrive.com",
+    "sanjay@idrive.com",
+    "miraj.ruparel@idrive.com"
+  ],
+  "username": "london.welcome1234@gmail.com",
+  "enabled": true,
+  "transport": "microsoft_graph",
+  "gmail_oauth_client_id": "875657913604-rtm7i4mba0tfis9ist1kbck883p5ki6o.apps.googleusercontent.com",
+  "graph_tenant_id": "8a633d30-a054-4b0e-b2f2-fd606a8dc341",
+  "graph_client_id": "35905190-af6e-4139-ac35-1fa1c361c76b"
+}

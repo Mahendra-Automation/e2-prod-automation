@@ -1,0 +1,275 @@
+ID	Suite	Module	Function	Summary	Implementation
+TC001	rest	authentication	tc001_valid_regional_credentials	Valid regional credentials	built-in
+TC002	rest	authentication	tc002_signed_listing_with_query_parameters	Signed listing with query parameters	built-in
+TC003	rest	authentication	tc003_signed_upload_with_payload_hash	Signed upload with payload hash	built-in
+TC004	rest	authentication	tc004_invalid_access_key	Invalid access key	built-in
+TC005	rest	authentication	tc005_wrong_signing_secret	Wrong signing secret	built-in
+TC006	rest	authentication	tc006_changed_payload_after_signing	Changed payload after signing	built-in
+TC007	rest	authentication	tc007_clock_skew_boundary	Clock skew boundary	built-in
+TC008	rest	authentication	tc008_signed_encoded_key	Signed encoded key	built-in
+TC010	rest	permissions	tc010_read_only_key_reads	Read only key reads	built-in
+TC011	rest	permissions	tc011_upload_only_key_writes	Upload only key writes	built-in
+TC012	rest	permissions	tc012_assigned_bucket_access	Assigned bucket access	built-in
+TC013	rest	permissions	tc013_read_only_key_cannot_upload	Read only key cannot upload	built-in
+TC014	rest	permissions	tc014_upload_only_key_cannot_read	Upload only key cannot read	built-in
+TC015	rest	permissions	tc015_unassigned_bucket_denied	Unassigned bucket denied	built-in
+TC017	rest	permissions	tc017_cross_region_endpoint_selection	Cross region endpoint selection	built-in
+TC019	rest	buckets	tc019_create_dated_regional_bucket	Create dated regional bucket	built-in
+TC020	rest	buckets	tc020_head_new_bucket	Head new bucket	built-in
+TC021	rest	buckets	tc021_new_bucket_appears_in_listing	New bucket appears in listing	built-in
+TC022	rest	buckets	tc022_prohibited_bucket_characters	Prohibited bucket characters	built-in
+TC023	rest	buckets	tc023_accept_bucket_prefixes_and_suffixes	Accept bucket prefixes and suffixes	built-in
+TC024	rest	buckets	tc024_create_permission_denied	Create permission denied	built-in
+TC025	rest	buckets	tc025_bucket_name_length_limits	Bucket name length limits	built-in
+TC026	rest	buckets	tc026_outside_bucket_name_limits	Outside bucket name limits	built-in
+TC027	rest	buckets	tc027_concurrent_duplicate_creation	Concurrent duplicate creation	built-in
+TC028	rest	buckets	tc028_list_accessible_buckets	List accessible buckets	built-in
+TC029	rest	buckets	tc029_head_accessible_bucket	Head accessible bucket	built-in
+TC030	rest	buckets	tc030_read_bucket_location	Read bucket location	built-in
+TC031	rest	buckets	tc031_head_absent_bucket	Head absent bucket	built-in
+TC032	rest	buckets	tc032_head_inaccessible_bucket	Head inaccessible bucket	built-in
+TC033	rest	buckets	tc033_location_permission_denied	Location permission denied	built-in
+TC034	rest	buckets	tc034_empty_account_listing	Empty account listing	built-in
+TC035	rest	buckets	tc035_listing_after_creation_or_deletion	Listing after creation or deletion	built-in
+TC036	rest	buckets	tc036_regional_routing	Regional routing	built-in
+TC037	rest	buckets	tc037_delete_empty_bucket	Delete empty bucket	built-in
+TC038	rest	buckets	tc038_deleted_bucket_absent_from_list	Deleted bucket absent from list	built-in
+TC039	rest	buckets	tc039_head_after_delete	Head after delete	built-in
+TC040	rest	buckets	tc040_reject_nonempty_bucket_deletion	Reject nonempty bucket deletion	built-in
+TC041	rest	buckets	tc041_reject_bucket_with_retained_versions	Reject bucket with retained versions	built-in
+TC042	rest	buckets	tc042_deny_unauthorized_bucket_deletion	Deny unauthorized bucket deletion	built-in
+TC043	rest	buckets	tc043_repeat_deletion	Repeat deletion	built-in
+TC044	rest	buckets	tc044_upload_concurrent_with_deletion	Upload concurrent with deletion	built-in
+TC045	rest	buckets	tc045_recreate_deleted_bucket	Recreate deleted bucket	built-in
+TC046	rest	objects	tc046_upload_and_compare_bytes	Upload and compare bytes	built-in
+TC047	rest	objects	tc047_overwrite_with_different_file	Overwrite with different file	built-in
+TC048	rest	objects	tc048_upload_metadata	Upload metadata	built-in
+TC049	rest	objects	tc049_upload_to_missing_bucket	Upload to missing bucket	built-in
+TC050	rest	objects	tc050_deny_unauthorized_upload	Deny unauthorized upload	built-in
+TC051	rest	objects	tc051_reject_mismatched_checksum	Reject mismatched checksum	built-in
+TC052	rest	objects	tc052_zero_byte_upload	Zero byte upload	built-in
+TC053	rest	objects	tc053_single_put_size_limit	Single PUT size limit	built-in
+TC054	rest	objects	tc054_interrupted_upload	Interrupted upload	built-in
+TC055	rest	object_keys	tc055_key_with_spaces	Key with spaces	built-in
+TC056	rest	object_keys	tc056_unicode_key	Unicode key	built-in
+TC057	rest	object_keys	tc057_reserved_characters	Reserved characters	built-in
+TC058	rest	object_keys	tc058_oversize_key	Oversize key	built-in
+TC059	rest	object_keys	tc059_malformed_url_encoding	Malformed URL encoding	built-in
+TC060	rest	object_keys	tc060_missing_sdk_key_argument	Missing SDK Key argument	built-in
+TC061	rest	object_keys	tc061_maximum_key_length	Maximum key length	built-in
+TC062	rest	object_keys	tc062_case_and_normalization_variants	Case and normalization variants	built-in
+TC063	rest	object_keys	tc063_preserve_slashes_and_spaces	Preserve slashes and spaces	built-in
+TC064	rest	conditional_writes	tc064_update_with_current_etag	Update with current ETag	built-in
+TC065	rest	conditional_writes	tc065_update_existing_with_wildcard	Update existing with wildcard	built-in
+TC066	rest	conditional_writes	tc066_create_only_new_key	Create only new key	built-in
+TC067	rest	conditional_writes	tc067_reject_stale_etag	Reject stale ETag	built-in
+TC068	rest	conditional_writes	tc068_reject_duplicate_create_only	Reject duplicate create only	built-in
+TC069	rest	conditional_writes	tc069_reject_update_only_on_missing_key	Reject update only on missing key	built-in
+TC070	rest	conditional_writes	tc070_concurrent_create_only	Concurrent create only	built-in
+TC071	rest	conditional_writes	tc071_concurrent_same_etag_writes	Concurrent identical writes with the same ETag	built-in
+TC072	rest	conditional_writes	tc072_conditional_put_versus_delete	Conditional PUT versus delete	built-in
+TC073	rest	objects	tc073_download_checksum	Download checksum	built-in
+TC074	rest	objects	tc074_head_metadata	Head metadata	built-in
+TC075	rest	objects	tc075_retrieve_specific_version	Retrieve specific version	built-in
+TC076	rest	objects	tc076_read_missing_key	Read missing key	built-in
+TC077	rest	objects	tc077_read_absent_version	Read absent version	built-in
+TC078	rest	objects	tc078_deny_unauthorized_read	Deny unauthorized read	built-in
+TC079	rest	objects	tc079_head_and_get_empty_object	Head and get empty object	built-in
+TC080	rest	objects	tc080_read_during_overwrite	Read during overwrite	built-in
+TC081	rest	objects	tc081_read_current_delete_marker	Read current delete marker	built-in
+TC082	rest	ranges	tc082_middle_byte_range	Middle byte range	built-in
+TC083	rest	ranges	tc083_suffix_range	Suffix range	built-in
+TC084	rest	ranges	tc084_conditional_read_succeeds	Conditional read succeeds	built-in
+TC085	rest	ranges	tc085_range_beyond_eof	Range beyond EOF	built-in
+TC086	rest	ranges	tc086_malformed_range	Malformed range	built-in
+TC087	rest	ranges	tc087_conditional_read_fails	Conditional read fails	built-in
+TC088	rest	ranges	tc088_first_and_last_byte	First and last byte	built-in
+TC089	rest	ranges	tc089_range_beyond_last_byte	Range beyond last byte	built-in
+TC090	rest	ranges	tc090_range_with_version	Range with version	built-in
+TC091	rest	copy	tc091_copy_within_bucket	Copy within bucket	built-in
+TC092	rest	copy	tc092_copy_between_buckets	Copy between buckets	built-in
+TC093	rest	copy	tc093_copy_specific_version	Copy specific version	built-in
+TC094	rest	copy	tc094_missing_copy_source	Missing copy source	built-in
+TC095	rest	copy	tc095_source_permission_denied	Source permission denied	built-in
+TC096	rest	copy	tc096_destination_permission_denied	Destination permission denied	built-in
+TC097	rest	copy	tc097_overwrite_destination	Overwrite destination	built-in
+TC098	rest	copy	tc098_copy_encoded_key	Copy encoded key	built-in
+TC099	rest	copy	tc099_source_modified_during_copy	Source modified during copy	built-in
+TC100	rest	deletion	tc100_delete_single_object	Delete single object	built-in
+TC101	rest	deletion	tc101_delete_specific_version	Delete specific version	built-in
+TC102	rest	deletion	tc102_delete_batch_and_inspect_items	Delete batch and inspect items	built-in
+TC103	rest	deletion	tc103_deny_unauthorized_delete	Deny unauthorized delete	built-in
+TC104	rest	deletion	tc104_malformed_delete_xml	Malformed delete XML	built-in
+TC105	rest	deletion	tc105_delete_retained_version_denied	Delete retained version denied	built-in
+TC106	rest	deletion	tc106_repeat_object_delete	Repeat object delete	built-in
+TC107	rest	deletion	tc107_mixed_batch_results	Mixed batch results	built-in
+TC108	rest	deletion	tc108_batch_count_boundaries	Batch count boundaries	built-in
+TC109	rest	listing	tc109_list_known_inventory	List known inventory	built-in
+TC110	rest	listing	tc110_filter_by_prefix_and_delimiter	Filter by prefix and delimiter	built-in
+TC111	rest	listing	tc111_traverse_all_pages	Traverse all pages	built-in
+TC112	rest	listing	tc112_list_permission_denied	List permission denied	built-in
+TC113	rest	listing	tc113_invalid_continuation_token	Invalid continuation token	built-in
+TC114	rest	listing	tc114_invalid_list_parameter	Invalid list parameter	built-in
+TC115	rest	listing	tc115_empty_and_single_key_listings	Empty and single key listings	built-in
+TC116	rest	listing	tc116_page_size_boundaries	Page size boundaries	built-in
+TC117	rest	listing	tc117_listing_during_mutation	Listing during mutation	built-in
+TC118	rest	object_tags	tc118_write_and_read_tags	Write and read tags	built-in
+TC119	rest	object_tags	tc119_replace_tag_set	Replace tag set	built-in
+TC120	rest	object_tags	tc120_delete_version_tags	Delete version tags	built-in
+TC121	rest	object_tags	tc121_malformed_tag_xml	Malformed tag XML	built-in
+TC122	rest	object_tags	tc122_tag_permission_denied	Tag permission denied	built-in
+TC123	rest	object_tags	tc123_duplicate_tag_keys	Duplicate tag keys	built-in
+TC124	rest	object_tags	tc124_tag_count_limits	Tag count limits	built-in
+TC125	rest	object_tags	tc125_tag_length_and_unicode	Tag length and Unicode	built-in
+TC126	rest	object_tags	tc126_version_tag_isolation	Version tag isolation	built-in
+TC127	rest	multipart	tc127_initiate_upload	Initiate upload	built-in
+TC128	rest	multipart	tc128_upload_file_parts	Upload file parts	built-in
+TC129	rest	multipart	tc129_list_parts_and_uploads	List parts and uploads	built-in
+TC130	rest	multipart	tc130_invalid_upload_id	Invalid upload ID	built-in
+TC131	rest	multipart	tc131_invalid_part_number	Invalid part number	built-in
+TC132	rest	multipart	tc132_incorrect_part_checksum	Incorrect part checksum	built-in
+TC133	rest	multipart	tc133_upload_out_of_order	Upload out of order	built-in
+TC134	rest	multipart	tc134_replace_part_number	Replace part number	built-in
+TC135	rest	multipart	tc135_multipart_size_and_count_limits	Multipart size and count limits	built-in
+TC136	rest	multipart	tc136_complete_and_compare_bytes	Complete and compare bytes	built-in
+TC137	rest	multipart	tc137_abort_active_upload	Abort active upload	built-in
+TC138	rest	multipart	tc138_copy_ranges_into_parts	Copy ranges into parts	built-in
+TC139	rest	multipart	tc139_wrong_completion_etag	Wrong completion ETag	built-in
+TC140	rest	multipart	tc140_invalid_order_or_undersized_part	Invalid order or undersized part	built-in
+TC141	rest	multipart	tc141_invalid_copy_source_range	Invalid copy source range	built-in
+TC142	rest	multipart	tc142_repeat_completion	Repeat completion	built-in
+TC143	rest	multipart	tc143_abort_during_completion	Abort during completion	built-in
+TC144	rest	multipart	tc144_failed_upload_cleanup	Failed upload cleanup	built-in
+TC145	rest	versioning	tc145_enable_versioning	Enable versioning	built-in
+TC146	rest	versioning	tc146_retrieve_both_revisions	Retrieve both revisions	built-in
+TC147	rest	versioning	tc147_list_latest_versions_and_markers	List latest versions and markers	built-in
+TC148	rest	versioning	tc148_invalid_version_state	Invalid version state	built-in
+TC149	rest	versioning	tc149_versioning_permission_denied	Versioning permission denied	built-in
+TC150	rest	versioning	tc150_missing_version	Missing version	built-in
+TC151	rest	versioning	tc151_suspend_and_resume	Suspend and resume	built-in
+TC152	rest	versioning	tc152_null_version_transitions	Null version transitions	built-in
+TC153	rest	versioning	tc153_paginate_versions	Paginate versions	built-in
+TC154	rest	object_lock	tc154_create_locked_bucket	Create locked bucket	built-in
+TC155	rest	object_lock	tc155_enable_and_read_legal_hold	Enable and read legal hold	built-in
+TC156	rest	object_lock	tc156_release_hold_then_delete	Release hold then delete	built-in
+TC157	rest	object_lock	tc157_invalid_lock_configuration	Invalid lock configuration	built-in
+TC158	rest	object_lock	tc158_legal_hold_permission_denied	Legal hold permission denied	built-in
+TC159	rest	object_lock	tc159_delete_held_version	Delete held version	built-in
+TC160	rest	object_lock	tc160_version_specific_hold	Version specific hold	built-in
+TC161	rest	object_lock	tc161_repeat_hold_toggle	Repeat hold toggle	built-in
+TC162	rest	object_lock	tc162_hold_and_retention_interaction	Hold and retention interaction	built-in
+TC163	rest	retention	tc163_set_and_read_retention	Set and read retention	built-in
+TC164	rest	retention	tc164_extend_retention	Extend retention	built-in
+TC165	rest	retention	tc165_inherit_default_retention	Inherit default retention	built-in
+TC166	rest	retention	tc166_invalid_mode_or_timestamp	Invalid mode or timestamp	built-in
+TC167	rest	retention	tc167_reject_shortening	Reject shortening	built-in
+TC168	rest	retention	tc168_compliance_deletion_denied	Compliance deletion denied	built-in
+TC169	rest	retention	tc169_expiry_boundary	Expiry boundary	built-in
+TC170	rest	retention	tc170_governance_bypass_combinations	Governance bypass combinations	built-in
+TC171	rest	retention	tc171_default_after_prior_upload	Default after prior upload	built-in
+TC172	rest	cors	tc172_save_and_read_rules	Save and read rules	built-in
+TC173	rest	cors	tc173_allowed_preflight	Allowed preflight	built-in
+TC174	rest	cors	tc174_delete_cors	Delete CORS	built-in
+TC175	rest	cors	tc175_invalid_cors_rule	Invalid CORS rule	built-in
+TC176	rest	cors	tc176_disallowed_origin	Disallowed origin	built-in
+TC177	rest	cors	tc177_cors_permission_denied	CORS permission denied	built-in
+TC178	rest	cors	tc178_overlapping_rules	Overlapping rules	built-in
+TC179	rest	cors	tc179_wildcard_versus_exact_origins	Wildcard versus exact origins	built-in
+TC180	rest	cors	tc180_rule_limits_and_repeat_deletion	Rule limits and repeat deletion	built-in
+TC181	rest	encryption	tc181_default_encryption_on_upload	Default encryption on upload	built-in
+TC182	rest	encryption	tc182_customer_key_round_trip	Customer key round trip	built-in
+TC183	rest	encryption	tc183_remove_encryption_default	Remove encryption default	built-in
+TC184	rest	encryption	tc184_invalid_algorithm	Invalid algorithm	built-in
+TC185	rest	encryption	tc185_missing_or_wrong_customer_key	Missing or wrong customer key	built-in
+TC186	rest	encryption	tc186_bad_key_checksum	Bad key checksum	built-in
+TC187	rest	encryption	tc187_existing_versus_new_objects	Existing versus new objects	built-in
+TC188	rest	encryption	tc188_encrypted_multipart_and_copy	Encrypted multipart and copy	built-in
+TC189	rest	encryption	tc189_override_default_encryption	Override default encryption	built-in
+TC190	rest	lifecycle	tc190_save_and_read_rules	Save and read rules	built-in
+TC191	rest	lifecycle	tc191_edit_disable_delete_rule	Edit disable delete rule	built-in
+TC193	rest	lifecycle	tc193_malformed_filter	Malformed filter	built-in
+TC194	rest	lifecycle	tc194_invalid_expiry_value	Invalid expiry value	built-in
+TC195	rest	lifecycle	tc195_lifecycle_permission_denied	Lifecycle permission denied	built-in
+TC196	rest	lifecycle	tc196_overlapping_rules	Overlapping rules	built-in
+TC201	rest	policy_tags	tc201_bucket_tag_lifecycle	Bucket tag lifecycle	built-in
+TC204	rest	policy_tags	tc204_invalid_or_denied_tags	Invalid or denied tags	built-in
+TC207	rest	policy_tags	tc207_replace_tags_at_limits	Replace tags at limits	built-in
+TC211	rest	integrations	tc211_invalid_destination	Invalid destination	built-in
+TC213	rest	integrations	tc213_inaccessible_log_target	Inaccessible log target	built-in
+TC217	rest	select_content	tc217_select_all_records	Select all records	built-in
+TC218	rest	select_content	tc218_project_columns_in_order	Project columns in order	built-in
+TC219	rest	select_content	tc219_filter_matching_records	Filter matching records	built-in
+TC220	rest	select_content	tc220_invalid_sql	Invalid SQL	built-in
+TC221	rest	select_content	tc221_invalid_select_type	Invalid select type	built-in
+TC222	rest	select_content	tc222_zero_matching_records	Zero matching records	built-in
+TC223	rest	select_content	tc223_quoted_csv_fields	Quoted CSV fields	built-in
+TC224	rest	multipart	tc224_read_middle_part	Read middle part	built-in
+TC225	rest	multipart	tc225_invalid_get_part_numbers	Invalid GET part numbers	built-in
+TC226	rest	multipart	tc226_read_short_final_part	Read short final part	built-in
+TC227	rest	multipart	tc227_filter_active_uploads	Filter active uploads	built-in
+TC228	rest	multipart	tc228_paginate_same_key_uploads	Paginate same key uploads	built-in
+TC229	rest	multipart	tc229_list_before_first_part	List before first part	built-in
+TC230	rest	multipart	tc230_wrong_upload_etag	Wrong upload ETag	built-in
+TC231	rest	deletion	tc231_delete_two_explicit_versions	Delete two explicit versions	built-in
+TC232	rest	deletion	tc232_restore_after_marker_deletion	Restore after marker deletion	built-in
+TC234	rest	objects	tc234_response_headers_round_trip	Response headers round trip	built-in
+TC235	rest	objects	tc235_stale_write_creates_no_version	Stale write creates no version	built-in
+TC236	rest	objects	tc236_empty_object_create_only	Empty object create only	built-in
+TC237	rest	retention	tc237_read_retention_of_two_versions	Read retention of two versions	built-in
+TC238	rest	retention	tc238_retention_on_unlocked_bucket	Retention on unlocked bucket	built-in
+TC239	rest	retention	tc239_tag_held_version	Tag held version	built-in
+TC240	rest	cors	tc240_replace_origin_and_verify	Replace origin and verify	built-in
+TC241	rest	cors	tc241_invalid_update_preserves_cors	Invalid update preserves CORS	built-in
+TC243	rest	lifecycle	tc243_invalid_update_preserves_lifecycle	Invalid update preserves lifecycle	built-in
+TC244	rest	encryption	tc244_invalid_update_preserves_encryption	Invalid update preserves encryption	built-in
+TC245	rest	policy_tags	tc245_bucket_versus_object_tags	Bucket versus object tags	built-in
+TC251	rest	multipart	tc251_abort_one_same_key_upload	Abort one same key upload	built-in
+TC252	rest	cors	tc252_delete_cors_preserve_tags	Delete CORS preserve tags	built-in
+TC253	ui	buckets	tc253_create_from_buckets_by_region	Create from Buckets by region	UI steps required
+TC254	ui	buckets	tc254_create_from_dashboard	Create from Dashboard	UI steps required
+TC255	ui	buckets	tc255_unversioned_duplicate_upload	Unversioned duplicate upload	UI steps required
+TC256	ui	buckets	tc256_versioned_duplicate_upload	Versioned duplicate upload	UI steps required
+TC257	ui	buckets	tc257_lock_without_default_retention	Lock without default retention	UI steps required
+TC258	ui	buckets	tc258_encryption_during_creation	Encryption during creation	UI steps required
+TC259	ui	buckets	tc259_quick_setup_copy_settings	Quick setup copy settings	UI steps required
+TC260	ui	buckets	tc260_quick_setup_override	Quick setup override	UI steps required
+TC261	ui	buckets	tc261_duplicate_bucket_same_region	Duplicate bucket same region	UI steps required
+TC262	ui	buckets	tc262_duplicate_name_across_regions	Duplicate name across regions	UI steps required
+TC263	ui	buckets	tc263_invalid_creation_inputs	Invalid creation inputs	UI steps required
+TC264	ui	buckets	tc264_cancel_creation	Cancel creation	UI steps required
+TC265	ui	objects	tc265_same_name_different_folders	Same name different folders	UI steps required
+TC266	ui	objects	tc266_identical_versioned_uploads	Identical versioned uploads	UI steps required
+TC267	ui	objects	tc267_enable_versioning_after_upload	Enable versioning after upload	UI steps required
+TC268	ui	objects	tc268_upload_after_suspension	Upload after suspension	UI steps required
+TC269	ui	buckets	tc269_delete_empty_bucket	Delete empty bucket	UI steps required
+TC270	ui	buckets	tc270_reject_nonempty_deletion	Reject nonempty deletion	UI steps required
+TC271	ui	buckets	tc271_reject_bucket_with_hidden_versions	Reject bucket with hidden versions	UI steps required
+TC272	ui	buckets	tc272_delete_versions_then_bucket	Delete versions then bucket	UI steps required
+TC273	ui	buckets	tc273_cancel_deletion	Cancel deletion	UI steps required
+TC274	ui	retention	tc274_governance_default_at_creation	Governance default at creation	UI steps required
+TC275	ui	retention	tc275_compliance_default_at_creation	Compliance default at creation	UI steps required
+TC276	ui	retention	tc276_deny_governance_deletion	Deny governance deletion	UI steps required
+TC277	ui	retention	tc277_explicit_governance_bypass	Explicit governance bypass	UI steps required
+TC278	ui	retention	tc278_deny_compliance_bypass	Deny compliance bypass	UI steps required
+TC279	ui	retention	tc279_overwrite_retains_earlier_version	Overwrite retains earlier version	UI steps required
+TC280	ui	retention	tc280_change_default_duration	Change default duration	UI steps required
+TC281	ui	retention	tc281_hold_survives_expiry	Hold survives expiry	UI steps required
+TC282	ui	lifecycle	tc282_current_version_expiry	Current version expiry	UI steps required
+TC283	ui	lifecycle	tc283_noncurrent_version_expiry	Noncurrent version expiry	UI steps required
+TC284	ui	lifecycle	tc284_expired_marker_cleanup	Expired marker cleanup	UI steps required
+TC285	ui	lifecycle	tc285_invalid_rule_update	Invalid rule update	UI steps required
+TC286	ui	lifecycle	tc286_disable_and_resume	Disable and resume	UI steps required
+TC287	ui	lifecycle	tc287_retention_versus_lifecycle	Retention versus lifecycle	UI steps required
+TC288	ui	cors	tc288_apply_bucket_cors	Apply bucket CORS	UI steps required
+TC289	ui	cors	tc289_disallowed_method_or_header	Disallowed method or header	UI steps required
+TC290	ui	cors	tc290_regional_bucket_cors_isolation	Regional bucket CORS isolation	UI steps required
+TC291	ui	bucket_size	tc291_size_and_count_after_upload	Size and count after upload	UI steps required
+TC292	ui	bucket_size	tc292_empty_file_size_and_count	Empty file size and count	UI steps required
+TC293	ui	bucket_size	tc293_unversioned_overwrite_size	Unversioned overwrite size	UI steps required
+TC294	ui	bucket_size	tc294_versioned_usage_accounting	Versioned usage accounting	UI steps required
+TC295	ui	audit_logging	tc295_enable_audit_during_creation	Enable audit during creation	UI steps required
+TC296	ui	audit_logging	tc296_edit_logging_prefix	Edit logging prefix	UI steps required
+TC297	ui	audit_logging	tc297_reject_cross_region_target	Reject cross region target	UI steps required
+TC298	ui	audit_logging	tc298_hourly_log_delivery	Hourly log delivery	UI steps required
+TC299	ui	audit_logging	tc299_entry_threshold_delivery	Entry threshold delivery	UI steps required
+TC300	ui	audit_logging	tc300_disable_and_distinguish_buffered_events	Disable and distinguish buffered events	UI steps required

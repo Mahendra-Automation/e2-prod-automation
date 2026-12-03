@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "path": "upload_primary.bin",
+      "sha256": "252c6c41be1c7544b02b8d9521d4010d4f31042d44ef852b37198266e6b3642d"
+    },
+    {
+      "path": "upload_replacement.bin",
+      "sha256": "2c665d257576539402a1b96c400b090e51a2780b9c261396afcc5dc98a3c939d"
+    },
+    {
+      "path": "upload_empty.bin",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "upload_multipart.bin",
+      "sha256": "efdfcc232d16aa32b66df48851b548c7e8084c46e614a7c9ebc2e290e692c8af"
+    },
+    {
+      "path": "select_input.csv",
+      "sha256": "1940d3adbaa23fe2a7e8d69ea6b54348acf0f0af62442492705d0bb0a48ffe1d"
+    }
+  ]
+}

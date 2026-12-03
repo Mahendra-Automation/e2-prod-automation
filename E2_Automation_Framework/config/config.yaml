@@ -1,0 +1,46 @@
+credentials_file: config/region_credentials.json
+bucket_prefix: e2-automation
+date_format: '%Y%m%d'
+create_buckets: true
+endpoints:
+  Oregon: https://s3.us-west-1.idrivee2.com
+  Los Angeles: https://s3.us-west-2.idrivee2.com
+  San Jose: https://s3.us-west-3.idrivee2.com
+  Oregon-2: https://s3.us-west-4.idrivee2.com
+  Phoenix: https://s3.us-southwest-1.idrivee2.com
+  Chicago: https://s3.us-midwest-1.idrivee2.com
+  Dallas: https://s3.us-central-1.idrivee2.com
+  Virginia: https://s3.us-east-1.idrivee2.com
+  Miami: https://s3.us-southeast-1.idrivee2.com
+  Montreal: https://s3.ca-east-1.idrivee2.com
+  Ireland: https://s3.eu-west-1.idrivee2.com
+  London: https://s3.eu-west-2.idrivee2.com
+  London-2: https://s3.eu-west-3.idrivee2.com
+  Paris: https://s3.eu-west-4.idrivee2.com
+  Frankfurt-2: https://s3.eu-central-1.idrivee2.com
+  Frankfurt: https://s3.eu-central-2.idrivee2.com
+  Milan: https://s3.eu-south-1.idrivee2.com
+  Singapore: https://s3.ap-southeast-1.idrivee2.com
+  Singapore-2: https://s3.ap-southeast-2.idrivee2.com
+  Tokyo: https://s3.ap-northeast-1.idrivee2.com
+region_codes:
+  Oregon: us-west-1
+  Los Angeles: us-west-2
+  San Jose: us-west-3
+  Oregon-2: us-west-4
+  Phoenix: us-southwest-1
+  Chicago: us-midwest-1
+  Dallas: us-central-1
+  Virginia: us-east-1
+  Miami: us-southeast-1
+  Montreal: ca-east-1
+  Ireland: eu-west-1
+  London: eu-west-2
+  London-2: eu-west-3
+  Paris: eu-west-4
+  Frankfurt-2: eu-central-1
+  Frankfurt: eu-central-2
+  Milan: eu-south-1
+  Singapore: ap-southeast-1
+  Singapore-2: ap-southeast-2
+  Tokyo: ap-northeast-1

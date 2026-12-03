@@ -1,0 +1,9 @@
+boto3>=1.40,<2
+PyYAML>=6,<7
+pytest>=8,<9
+jsonschema>=4.20,<5
+playwright>=1.45,<2
+python-dotenv>=1,<2
+
+google-auth-oauthlib>=1.2,<2
+msal>=1.29,<2

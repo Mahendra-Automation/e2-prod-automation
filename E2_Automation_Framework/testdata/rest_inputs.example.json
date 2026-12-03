@@ -1,0 +1,35 @@
+{
+  "TC012": {
+    "assigned_bucket": null
+  },
+  "TC053": {
+    "filename": "upload_single_put_5gib.bin"
+  },
+  "TC105": {
+    "retention_seconds": null
+  },
+  "TC162": {
+    "retention_seconds": null
+  },
+  "TC163": {
+    "retention_seconds": null
+  },
+  "TC164": {
+    "retention_seconds": null
+  },
+  "TC167": {
+    "retention_seconds": null
+  },
+  "TC168": {
+    "retention_seconds": null
+  },
+  "TC169": {
+    "retention_seconds": null
+  },
+  "TC170": {
+    "retention_seconds": null
+  },
+  "TC237": {
+    "retention_seconds": null
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "Oregon": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Los Angeles": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "San Jose": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Oregon-2": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Phoenix": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Chicago": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Dallas": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Virginia": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Miami": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Montreal": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Ireland": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "London": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "London-2": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Paris": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Frankfurt-2": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Frankfurt": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Milan": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Singapore": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Singapore-2": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  },
+  "Tokyo": {
+    "assigned_bucket": null,
+    "retention_seconds": null
+  }
+}
