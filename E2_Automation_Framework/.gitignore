@@ -5,6 +5,17 @@ config/region_credentials.json
 test_data/uploads/*
 !test_data/uploads/README.md
 !test_data/uploads/upload_manifest.json
+!test_data/uploads/.gitattributes
+!test_data/uploads/REFERENCES.md
+!test_data/uploads/select_expected.csv
+!test_data/uploads/select_input.csv
+!test_data/uploads/select_query.sql
+!test_data/uploads/upload_empty.bin
+!test_data/uploads/upload_multipart.bin
+!test_data/uploads/upload_primary.bin
+!test_data/uploads/upload_replacement.bin
+!test_data/uploads/website_error.html
+!test_data/uploads/website_index.html
 test_data/ui/ui_test_data.json
 logs/*
 reports/*

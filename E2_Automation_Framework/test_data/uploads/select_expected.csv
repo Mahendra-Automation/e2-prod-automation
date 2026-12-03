@@ -1,0 +1,300 @@
+TC001,authentication,Valid regional credentials
+TC002,authentication,Signed listing with query parameters
+TC003,authentication,Signed upload with payload hash
+TC004,authentication,Invalid access key
+TC005,authentication,Wrong signing secret
+TC006,authentication,Changed payload after signing
+TC007,authentication,Clock skew boundary
+TC008,authentication,Signed encoded key
+TC009,authentication,Rotate key during requests
+TC010,permissions,Read only key reads
+TC011,permissions,Upload only key writes
+TC012,permissions,Assigned bucket access
+TC013,permissions,Read only key cannot upload
+TC014,permissions,Upload only key cannot read
+TC015,permissions,Unassigned bucket denied
+TC016,permissions,Allow listing toggled
+TC017,permissions,Cross region endpoint selection
+TC018,permissions,Permission change in session
+TC019,buckets,Create dated regional bucket
+TC020,buckets,Head new bucket
+TC021,buckets,New bucket appears in listing
+TC022,buckets,Prohibited bucket characters
+TC023,buckets,Invalid bucket name structure
+TC024,buckets,Create permission denied
+TC025,buckets,Bucket name length limits
+TC026,buckets,Outside bucket name limits
+TC027,buckets,Concurrent duplicate creation
+TC028,buckets,List accessible buckets
+TC029,buckets,Head accessible bucket
+TC030,buckets,Read bucket location
+TC031,buckets,Head absent bucket
+TC032,buckets,Head inaccessible bucket
+TC033,buckets,Location permission denied
+TC034,buckets,Empty account listing
+TC035,buckets,Listing after creation or deletion
+TC036,buckets,Regional routing
+TC037,buckets,Delete empty bucket
+TC038,buckets,Deleted bucket absent from list
+TC039,buckets,Head after delete
+TC040,buckets,Reject nonempty bucket deletion
+TC041,buckets,Reject bucket with retained versions
+TC042,buckets,Deny unauthorized bucket deletion
+TC043,buckets,Repeat deletion
+TC044,buckets,Upload concurrent with deletion
+TC045,buckets,Recreate deleted bucket
+TC046,objects,Upload and compare bytes
+TC047,objects,Overwrite with different file
+TC048,objects,Upload metadata
+TC049,objects,Upload to missing bucket
+TC050,objects,Deny unauthorized upload
+TC051,objects,Reject mismatched checksum
+TC052,objects,Zero byte upload
+TC053,objects,Single PUT size limit
+TC054,objects,Interrupted upload
+TC055,object_keys,Key with spaces
+TC056,object_keys,Unicode key
+TC057,object_keys,Reserved characters
+TC058,object_keys,Oversize key
+TC059,object_keys,Malformed URL encoding
+TC060,object_keys,Missing SDK Key argument
+TC061,object_keys,Maximum key length
+TC062,object_keys,Case and normalization variants
+TC063,object_keys,Preserve slashes and spaces
+TC064,conditional_writes,Update with current ETag
+TC065,conditional_writes,Update existing with wildcard
+TC066,conditional_writes,Create only new key
+TC067,conditional_writes,Reject stale ETag
+TC068,conditional_writes,Reject duplicate create only
+TC069,conditional_writes,Reject update only on missing key
+TC070,conditional_writes,Concurrent create only
+TC071,conditional_writes,Concurrent same ETag writes
+TC072,conditional_writes,Conditional PUT versus delete
+TC073,objects,Download checksum
+TC074,objects,Head metadata
+TC075,objects,Retrieve specific version
+TC076,objects,Read missing key
+TC077,objects,Read absent version
+TC078,objects,Deny unauthorized read
+TC079,objects,Head and get empty object
+TC080,objects,Read during overwrite
+TC081,objects,Read current delete marker
+TC082,ranges,Middle byte range
+TC083,ranges,Suffix range
+TC084,ranges,Conditional read succeeds
+TC085,ranges,Range beyond EOF
+TC086,ranges,Malformed range
+TC087,ranges,Conditional read fails
+TC088,ranges,First and last byte
+TC089,ranges,Range beyond last byte
+TC090,ranges,Range with version
+TC091,copy,Copy within bucket
+TC092,copy,Copy between buckets
+TC093,copy,Copy specific version
+TC094,copy,Missing copy source
+TC095,copy,Source permission denied
+TC096,copy,Destination permission denied
+TC097,copy,Overwrite destination
+TC098,copy,Copy encoded key
+TC099,copy,Source modified during copy
+TC100,deletion,Delete single object
+TC101,deletion,Delete specific version
+TC102,deletion,Delete batch and inspect items
+TC103,deletion,Deny unauthorized delete
+TC104,deletion,Malformed delete XML
+TC105,deletion,Delete retained version denied
+TC106,deletion,Repeat object delete
+TC107,deletion,Mixed batch results
+TC108,deletion,Batch count boundaries
+TC109,listing,List known inventory
+TC110,listing,Filter by prefix and delimiter
+TC111,listing,Traverse all pages
+TC112,listing,List permission denied
+TC113,listing,Invalid continuation token
+TC114,listing,Invalid list parameter
+TC115,listing,Empty and single key listings
+TC116,listing,Page size boundaries
+TC117,listing,Listing during mutation
+TC118,object_tags,Write and read tags
+TC119,object_tags,Replace tag set
+TC120,object_tags,Delete version tags
+TC121,object_tags,Malformed tag XML
+TC122,object_tags,Tag permission denied
+TC123,object_tags,Duplicate tag keys
+TC124,object_tags,Tag count limits
+TC125,object_tags,Tag length and Unicode
+TC126,object_tags,Version tag isolation
+TC127,multipart,Initiate upload
+TC128,multipart,Upload file parts
+TC129,multipart,List parts and uploads
+TC130,multipart,Invalid upload ID
+TC131,multipart,Invalid part number
+TC132,multipart,Incorrect part checksum
+TC133,multipart,Upload out of order
+TC134,multipart,Replace part number
+TC135,multipart,Multipart size and count limits
+TC136,multipart,Complete and compare bytes
+TC137,multipart,Abort active upload
+TC138,multipart,Copy ranges into parts
+TC139,multipart,Wrong completion ETag
+TC140,multipart,Invalid order or undersized part
+TC141,multipart,Invalid copy source range
+TC142,multipart,Repeat completion
+TC143,multipart,Abort during completion
+TC144,multipart,Failed upload cleanup
+TC145,versioning,Enable versioning
+TC146,versioning,Retrieve both revisions
+TC147,versioning,List latest versions and markers
+TC148,versioning,Invalid version state
+TC149,versioning,Versioning permission denied
+TC150,versioning,Missing version
+TC151,versioning,Suspend and resume
+TC152,versioning,Null version transitions
+TC153,versioning,Paginate versions
+TC154,object_lock,Create locked bucket
+TC155,object_lock,Enable and read legal hold
+TC156,object_lock,Release hold then delete
+TC157,object_lock,Invalid lock configuration
+TC158,object_lock,Legal hold permission denied
+TC159,object_lock,Delete held version
+TC160,object_lock,Version specific hold
+TC161,object_lock,Repeat hold toggle
+TC162,object_lock,Hold and retention interaction
+TC163,retention,Set and read retention
+TC164,retention,Extend retention
+TC165,retention,Inherit default retention
+TC166,retention,Invalid mode or timestamp
+TC167,retention,Reject shortening
+TC168,retention,Compliance deletion denied
+TC169,retention,Expiry boundary
+TC170,retention,Governance bypass combinations
+TC171,retention,Default after prior upload
+TC172,cors,Save and read rules
+TC173,cors,Allowed preflight
+TC174,cors,Delete CORS
+TC175,cors,Invalid CORS rule
+TC176,cors,Disallowed origin
+TC177,cors,CORS permission denied
+TC178,cors,Overlapping rules
+TC179,cors,Wildcard versus exact origins
+TC180,cors,Rule limits and repeat deletion
+TC181,encryption,Default encryption on upload
+TC182,encryption,Customer key round trip
+TC183,encryption,Remove encryption default
+TC184,encryption,Invalid algorithm
+TC185,encryption,Missing or wrong customer key
+TC186,encryption,Bad key checksum
+TC187,encryption,Existing versus new objects
+TC188,encryption,Encrypted multipart and copy
+TC189,encryption,Override default encryption
+TC190,lifecycle,Save and read rules
+TC191,lifecycle,Edit disable delete rule
+TC192,lifecycle,Observe eligible expiry
+TC193,lifecycle,Malformed filter
+TC194,lifecycle,Invalid expiry value
+TC195,lifecycle,Lifecycle permission denied
+TC196,lifecycle,Overlapping rules
+TC197,lifecycle,Versions and expired markers
+TC198,lifecycle,Prefix tag age boundaries
+TC199,policy_tags,Apply policy and verify allow
+TC200,policy_tags,Policy condition allows
+TC201,policy_tags,Bucket tag lifecycle
+TC202,policy_tags,Malformed policy
+TC203,policy_tags,Explicit denial
+TC204,policy_tags,Invalid or denied tags
+TC205,policy_tags,Deny precedence
+TC206,policy_tags,Principal and resource boundary
+TC207,policy_tags,Replace tags at limits
+TC208,integrations,Deliver notification
+TC209,integrations,Serve website documents
+TC210,integrations,Deliver audit log
+TC211,integrations,Invalid destination
+TC212,integrations,Invalid website configuration
+TC213,integrations,Inaccessible log target
+TC214,integrations,Notification filters and delay
+TC215,integrations,Missing index or error page
+TC216,integrations,Logging enable disable timing
+TC217,select_content,Select all records
+TC218,select_content,Project columns in order
+TC219,select_content,Filter matching records
+TC220,select_content,Invalid SQL
+TC221,select_content,Invalid select type
+TC222,select_content,Zero matching records
+TC223,select_content,Quoted CSV fields
+TC224,multipart,Read middle part
+TC225,multipart,Invalid GET part numbers
+TC226,multipart,Read short final part
+TC227,multipart,Filter active uploads
+TC228,multipart,Paginate same key uploads
+TC229,multipart,List before first part
+TC230,multipart,Wrong upload ETag
+TC231,deletion,Delete two explicit versions
+TC232,deletion,Restore after marker deletion
+TC233,objects,Wrong expected bucket owner
+TC234,objects,Response headers round trip
+TC235,objects,Stale write creates no version
+TC236,objects,Empty object create only
+TC237,retention,Read retention of two versions
+TC238,retention,Retention on unlocked bucket
+TC239,retention,Tag held version
+TC240,cors,Replace origin and verify
+TC241,cors,Invalid update preserves CORS
+TC242,policy_tags,Invalid update preserves policy
+TC243,lifecycle,Invalid update preserves lifecycle
+TC244,encryption,Invalid update preserves encryption
+TC245,policy_tags,Bucket versus object tags
+TC246,integrations,Notification prefix and suffix
+TC247,integrations,Invalid update preserves notification
+TC248,integrations,Website index and error
+TC249,integrations,Remove website keep files
+TC250,integrations,Correlate audit entry
+TC251,multipart,Abort one same key upload
+TC252,cors,Delete CORS preserve tags
+TC253,buckets,Create from Buckets by region
+TC254,buckets,Create from Dashboard
+TC255,buckets,Unversioned duplicate upload
+TC256,buckets,Versioned duplicate upload
+TC257,buckets,Lock without default retention
+TC258,buckets,Encryption during creation
+TC259,buckets,Quick setup copy settings
+TC260,buckets,Quick setup override
+TC261,buckets,Duplicate bucket same region
+TC262,buckets,Duplicate name across regions
+TC263,buckets,Invalid creation inputs
+TC264,buckets,Cancel creation
+TC265,objects,Same name different folders
+TC266,objects,Identical versioned uploads
+TC267,objects,Enable versioning after upload
+TC268,objects,Upload after suspension
+TC269,buckets,Delete empty bucket
+TC270,buckets,Reject nonempty deletion
+TC271,buckets,Reject bucket with hidden versions
+TC272,buckets,Delete versions then bucket
+TC273,buckets,Cancel deletion
+TC274,retention,Governance default at creation
+TC275,retention,Compliance default at creation
+TC276,retention,Deny governance deletion
+TC277,retention,Explicit governance bypass
+TC278,retention,Deny compliance bypass
+TC279,retention,Overwrite retains earlier version
+TC280,retention,Change default duration
+TC281,retention,Hold survives expiry
+TC282,lifecycle,Current version expiry
+TC283,lifecycle,Noncurrent version expiry
+TC284,lifecycle,Expired marker cleanup
+TC285,lifecycle,Invalid rule update
+TC286,lifecycle,Disable and resume
+TC287,lifecycle,Retention versus lifecycle
+TC288,cors,Apply bucket CORS
+TC289,cors,Disallowed method or header
+TC290,cors,Regional bucket CORS isolation
+TC291,bucket_size,Size and count after upload
+TC292,bucket_size,Empty file size and count
+TC293,bucket_size,Unversioned overwrite size
+TC294,bucket_size,Versioned usage accounting
+TC295,audit_logging,Enable audit during creation
+TC296,audit_logging,Edit logging prefix
+TC297,audit_logging,Reject cross region target
+TC298,audit_logging,Hourly log delivery
+TC299,audit_logging,Entry threshold delivery
+TC300,audit_logging,Disable and distinguish buffered events

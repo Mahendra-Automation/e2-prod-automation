@@ -1,0 +1,5 @@
+# Preserve the exact bytes used by the upload and expected-result checks.
+*.bin binary
+*.csv -text whitespace=cr-at-eol
+*.sql -text whitespace=cr-at-eol
+*.html -text whitespace=cr-at-eol
