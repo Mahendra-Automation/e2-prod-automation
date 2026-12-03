@@ -1,4 +1,4 @@
-"""Select REST modules in TESTS_TO_RUN and individual cases in each module."""
+#"""Select REST modules in TESTS_TO_RUN and individual cases in each module.""" 
 import argparse
 import re
 from rest_automation.testcases import CASES as REST
